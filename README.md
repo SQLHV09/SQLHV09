@@ -1,23 +1,73 @@
-Hello there! 👋
-I’m Himanshu Verma, and I love turning complex cloud and data platforms challenges into elegant, automated solutions 💙.
+# 👋 Hi there, I'm Himanshu Verma  
 
-I spend my days building scalable, self-healing systems in the cloud, running databases in containers, and making sure infrastructure “just works” so developers can focus on building amazing things. Some of the technologies that make me tick:
+🚀 Senior Cloud Infrastructure Engineer | ☁️ AWS & Azure
+
+---
+
+## 💡 About Me  
+
+I’m a Senior Cloud Infrastructure Engineer designing and operating **scalable, highly available cloud systems**.  
+
+I specialize in **cloud platforms (AWS & Azure) , and DevOps automation**, with a strong focus on building infrastructure that is reliable, secure, and easy to manage.  
+
+I enjoy solving complex infrastructure problems and turning them into **simple, automated, and repeatable solutions**.  
+
+---
+
+## 🧰 Tech Stack  
+
+### ☁️ Cloud  
+- AWS  
+- Microsoft Azure  
+
+### ⚙️ Infrastructure & DevOps  
+- Terraform (Infrastructure as Code)  
+- Ansible  
+- Docker  
+- Kubernetes (EKS / AKS)  
+
+### 🔄 CI/CD  
+- Azure DevOps  
+- GitHub Actions  
+
+### 🗄️ Databases  
+- SQL Server
+- PostgreSQL
+- Cloud Database Platforms  
+- High Availability & Disaster Recovery  
+
+### 💻 Scripting  
+- Python
+- Powershell
+- Bash
+
+---
+
+## 🚀 What I Do  
+
+- Design and implement **cloud-native architectures**  
+- Build **scalable and self-healing systems**  
+- Automate infrastructure using **Terraform & CI/CD pipelines**  
+- Lead **cloud migration & modernization initiatives**  
+- Manage **containerized database platforms on Kubernetes**  
+
+---
+
+## 🌱 Currently Exploring  
+
+- GCP Architecture
+- Kubernetes for stateful workloads (databases)  
+- Advanced cloud-native architectures  
 
 
-Azure
-AWS
-Python, Powershell,Bash
-Kubernetes (EKS/AKS)
-SQL Server, PostgreSQL & Cloud Databases
-Infrastructure as Code (Terraform,ARM Temaplates, Bicep)
-CI/CD & DevOps Automation
+## 📫 Connect With Me  
 
-I’ve designed containerized database platforms that scale effortlessly, led cloud modernization projects, and migrated critical enterprise workloads with zero downtime. Basically, if it lives in the cloud or runs on Kubernetes, I’ve probably tinkered with it 😎.
+- 💼 LinkedIn  https://www.linkedin.com/in/hvsre/
+- 💻 GitHub  https://github.com/SQLHV09/SQLHV09
+- ✍️ Blog (coming soon…)  
 
-When I’m not wrangling servers and clusters, I love sharing what I learn—through blogs, tutorials, and talks about cloud, databases, and DevOps. Nothing beats helping someone solve a tricky problem and watching that “aha!” moment.
+---
 
-You can usually find me online here:
+## ⚡ Fun Fact  
 
-LinkedIn - https://www.linkedin.com/in/hvsre/
-GitHub- 
-Blog
+I automate things not because I’m lazy… but because I hate doing the same thing twice 😄  
